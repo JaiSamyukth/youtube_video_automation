@@ -137,7 +137,7 @@ def writer_prompt(ch: Channel, theme: Theme, topic: dict, revision_notes: str = 
     return _read("script-writer.md").format(
         channel_name=ch.name, theme_id=theme.id, tone=theme.tone, topic=topic["topic"],
         angle=topic.get("angle", ""), theme_guide=guide, editorial_standard=_read("editorial-standard.md"),
-        content_policy=_read("content-policy.md"), words_min=ch.words_min, words_max=ch.words_max,
+        hook_formulas=_read("hook-formulas.md"), content_policy=_read("content-policy.md"), words_min=ch.words_min, words_max=ch.words_max,
         promo=promo_block(ch, topic), revision_notes=("\nREVISION: your previous draft failed review. Fix every point below and return the "
                         "full revised JSON.\n" + revision_notes) if revision_notes else "")
 

@@ -10,6 +10,8 @@ ANGLE (optional): {angle}
 {promo}
 {editorial_standard}
 
+{hook_formulas}
+
 {content_policy}
 
 Work order: first decide the payoff and the final line, and make that final line reframe or answer the
@@ -22,6 +24,7 @@ backdrop or a clear change of shot, and a concrete drawable action for the stick
 Return JSON with exactly these keys:
 {{
   "hook": "the first spoken line (must equal beats[0].narration's first sentence)",
+  "hook_formula": "the number and name of the hook formula you used, e.g. 12 Can X do Y?",
   "curiosity_question": "the question the viewer is holding after 10 seconds",
   "midpoint_turn": "what changes at the midpoint",
   "payoff": "what the ending delivers",

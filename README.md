@@ -46,6 +46,13 @@ Here's what changed from the original bot, and why:
 - **Topic banks refill themselves.** When a theme has fewer than 8 topics left, the model proposes
   new ones and near-duplicates are dropped.
 
+## The team (Claude, by hand)
+
+Everything around the automatic Shorts (research, virality breakdowns, titles and thumbnails, comments,
+analytics, competitor scans, the weekly plan, repurposing) is done by Claude on request, not by more code.
+See [`team/README.md`](team/README.md). The writer prompt shares its 21 hook formulas
+(`prompts/hook-formulas.md`) with that playbook.
+
 ## The GenrecAI channel
 
 `genrec-tech` is a normal value-first tech channel that also promotes GenrecAI's own products
