@@ -182,6 +182,7 @@ def test_writer_and_critic_prompts_format():
     th = ch.themes[0]
     wp = script.writer_prompt(ch, th, {"topic": "T-rex vs a modern tank", "angle": ""})
     assert "T-rex" in wp and "VS MATCHUPS" in wp and "Prophet Muhammad" in wp
+    assert "HOOK FORMULAS" in wp and "hook_formula" in wp
     cp = script.critic_prompt(ch, th, good_script())
     assert "stranger_test" in cp
 
